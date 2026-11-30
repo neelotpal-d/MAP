@@ -4,7 +4,7 @@ Choose the installer for your operating system:
 
 | Platform | Download |
 |---|---|
-| Windows x86-64 | [MultiAxisPrinting-Setup-Windows.exe](https://github.com/RyanTaoLiu/MultiAxisPrinting/releases/download/interface-preview-2026-11-27-r2/MultiAxisPrinting-Setup-Windows.exe) |
+| Windows x86-64 | [MultiAxisPrinting-Setup-Windows.exe](https://github.com/RyanTaoLiu/MultiAxisPrinting/releases/download/interface-windows-course-2026-11-30/MultiAxisPrinting-Setup-Windows.exe) |
 | macOS 14+, Apple Silicon or Intel | [MultiAxisPrinting-Setup-macOS.zip](https://github.com/RyanTaoLiu/MultiAxisPrinting/releases/download/interface-preview-2026-11-27-r2/MultiAxisPrinting-Setup-macOS.zip) |
 | Linux x86-64 | [MultiAxisPrinting-Setup-Linux.sh](https://github.com/RyanTaoLiu/MultiAxisPrinting/releases/download/interface-linux-preview-2026-11-27/MultiAxisPrinting-Setup-Linux.sh) |
 
@@ -36,6 +36,8 @@ Go to [Windows](#windows), [macOS](#macos), [Linux](#linux-installer),
 3. After setup passes, select **Launch interface**.
 4. Later, use the **MultiAxisPrinting** Desktop or Start-menu shortcut. The
    **MultiAxisPrinting Instructions** shortcut opens the local course guide.
+
+The current **Windows course package** includes the updated interface controls, Z-up Fertility examples and all 19 supplied course downloads. After launching, use **Help > Course Instructions**. On managed devices, ask IT to review the specific download if organization policy blocks it; keep Windows protections enabled.
 
 No separate Python/Conda installation or environment activation is needed for
 this bootstrap route. Shortcuts target
@@ -379,7 +381,7 @@ Python/dependency installation can still require network access; supplying backe
 source alone is not a complete offline installer.
 
 Check downloads against the `SHA256SUMS.txt` from their own release. Read the
-[Windows/Mac verification record](https://github.com/RyanTaoLiu/MultiAxisPrinting/releases/download/interface-preview-2026-11-27-r2/VERIFICATION.json) or
+[Windows verification](https://github.com/RyanTaoLiu/MultiAxisPrinting/releases/download/interface-windows-course-2026-11-30/VERIFICATION.json) · [macOS verification](https://github.com/RyanTaoLiu/MultiAxisPrinting/releases/download/interface-preview-2026-11-27-r2/VERIFICATION.json) or
 [Linux verification record](https://github.com/RyanTaoLiu/MultiAxisPrinting/releases/download/interface-linux-preview-2026-11-27/VERIFICATION.json) for that artifact's
 tested scope. Use the named `application.zip` and its locked backend ZIP when
 matching source to a release. Included authorship and third-party notices apply.

@@ -591,8 +591,8 @@
   },
   {
     "path": "INSTALLERS.md",
-    "bytes": 22697,
-    "sha256": "8b4358495b44b4d051f8fe1f05e8dbbf2a810c3a47e39e124c21feaf243992be"
+    "bytes": 23158,
+    "sha256": "4339997276528688ba3faa952e0c34600a68bb8a09220ca85047d2035e5c3750"
   },
   {
     "path": "LICENSE_STATUS.md",
@@ -836,8 +836,8 @@
   },
   {
     "path": "README.md",
-    "bytes": 9313,
-    "sha256": "24a4c3b975b04b7dad72ce7337157d4e07d34bdc73c0b395e1790fb737fc5399"
+    "bytes": 9774,
+    "sha256": "3703ad9c36e7ce12377eefcd668d2113fe9db61bcbeaeae26dab274e4a205fe1"
   },
   {
     "path": "THIRD_PARTY_NOTICES.md",
