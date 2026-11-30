@@ -1,5 +1,9 @@
 # MAP — multi-axis process-planning tools
 
+## Current course notes: all platforms
+
+**Course notes are shared across Windows, macOS and Linux.** The current notes, screenshots and exercise links are maintained in the [course source](https://github.com/RyanTaoLiu/MultiAxisPrinting/tree/dev2/course_reporting). For notes-only changes, [refresh the course reading copy](https://github.com/RyanTaoLiu/MultiAxisPrinting/blob/dev2/COURSE_NOTES.md) without reinstalling the application. Installer downloads retain the application and offline guide snapshot recorded for their release.
+
 ## Install and launch
 
 ### Recommended: use the interface installation packages
@@ -13,7 +17,7 @@ your operating system from the table below.
 | macOS 14+, Apple Silicon or Intel | [MultiAxisPrinting-Setup-macOS.zip](https://github.com/RyanTaoLiu/MultiAxisPrinting/releases/download/interface-preview-2026-11-27-r2/MultiAxisPrinting-Setup-macOS.zip) | Extract the whole ZIP, open **Install MultiAxisPrinting.app**, then launch **MultiAxisPrinting.app** from your user Applications folder. |
 | Linux x86-64 | [MultiAxisPrinting-Setup-Linux.sh](https://github.com/RyanTaoLiu/MultiAxisPrinting/releases/download/interface-linux-preview-2026-11-27/MultiAxisPrinting-Setup-Linux.sh) | Run `bash MultiAxisPrinting-Setup-Linux.sh` in Terminal, then open **MultiAxisPrinting** from the application menu. |
 
-The current **Windows course package** includes the updated interface controls, Z-up Fertility examples and all 19 supplied course downloads. After launching, use **Help > Course Instructions**. On managed devices, ask IT to review the specific download if organization policy blocks it; keep Windows protections enabled.
+Course notes can be refreshed independently; see the course-notes section above.
 
 **Windows, macOS and Linux installers:** setup creates a dedicated Miniforge/Python
 environment and installs the pinned dependencies. You do not need to install

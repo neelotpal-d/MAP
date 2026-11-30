@@ -37,7 +37,7 @@ Go to [Windows](#windows), [macOS](#macos), [Linux](#linux-installer),
 4. Later, use the **MultiAxisPrinting** Desktop or Start-menu shortcut. The
    **MultiAxisPrinting Instructions** shortcut opens the local course guide.
 
-The current **Windows course package** includes the updated interface controls, Z-up Fertility examples and all 19 supplied course downloads. After launching, use **Help > Course Instructions**. On managed devices, ask IT to review the specific download if organization policy blocks it; keep Windows protections enabled.
+**Course notes are shared across Windows, macOS and Linux.** The current notes, screenshots and exercise links are maintained in the [course source](https://github.com/RyanTaoLiu/MultiAxisPrinting/tree/dev2/course_reporting). For notes-only changes, [refresh the course reading copy](https://github.com/RyanTaoLiu/MultiAxisPrinting/blob/dev2/COURSE_NOTES.md) without reinstalling the application. Installer downloads retain the application and offline guide snapshot recorded for their release.
 
 No separate Python/Conda installation or environment activation is needed for
 this bootstrap route. Shortcuts target
