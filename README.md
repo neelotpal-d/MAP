@@ -19,6 +19,8 @@ your operating system from the table below.
 
 Course notes can be refreshed independently; see the course-notes section above.
 
+**Cannot use the Windows EXE?** Download the [Windows application ZIP](https://github.com/RyanTaoLiu/MultiAxisPrinting/releases/download/interface-windows-course-2026-11-30/application.zip) and follow [terminal setup with an existing Conda installation](https://github.com/RyanTaoLiu/MultiAxisPrinting/blob/dev2/WINDOWS_INSTALL.md#manualsource-fallback).
+
 **Windows, macOS and Linux installers:** setup creates a dedicated Miniforge/Python
 environment and installs the pinned dependencies. You do not need to install
 Conda/Python separately or activate an environment manually. Mac setup may request

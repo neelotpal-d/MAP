@@ -1,5 +1,7 @@
 # Install, launch and locate MultiAxisPrinting
 
+**Cannot use the Windows EXE?** Download the [Windows application ZIP](https://github.com/RyanTaoLiu/MultiAxisPrinting/releases/download/interface-windows-course-2026-11-30/application.zip) and follow [terminal setup with an existing Conda installation](https://github.com/RyanTaoLiu/MultiAxisPrinting/blob/dev2/WINDOWS_INSTALL.md#manualsource-fallback).
+
 Choose the installer for your operating system:
 
 | Platform | Download |
@@ -194,9 +196,13 @@ is available. These steps follow the
 
 #### Step 2: extract the application
 
-Download **application.zip** from the
-[shared manual source download](https://github.com/RyanTaoLiu/MultiAxisPrinting/releases/download/interface-linux-preview-2026-11-27/application.zip)
-and extract it into a new folder you will keep at the same location.
+Choose **application.zip** for the installation route:
+
+- **Windows:** [current Windows application ZIP](https://github.com/RyanTaoLiu/MultiAxisPrinting/releases/download/interface-windows-course-2026-11-30/application.zip). This is the
+  terminal alternative to the application EXE; see the [Windows terminal guide](https://github.com/RyanTaoLiu/MultiAxisPrinting/blob/dev2/WINDOWS_INSTALL.md#manualsource-fallback).
+- **macOS/Linux:** [shared manual source ZIP](https://github.com/RyanTaoLiu/MultiAxisPrinting/releases/download/interface-linux-preview-2026-11-27/application.zip).
+
+Extract it into a new folder you will keep at the same location.
 These examples use `%USERPROFILE%\MultiAxisPrinting` on Windows and `~/MultiAxisPrinting`
 on Mac/Linux. Open that folder and check that `setup.py`, `launch.py` and
 `MultiAxisPrinting-dev/` are directly inside it. If extraction adds another
