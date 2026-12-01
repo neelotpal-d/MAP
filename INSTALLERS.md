@@ -62,13 +62,15 @@ Follow [manual setup](https://github.com/RyanTaoLiu/MultiAxisPrinting/blob/dev2/
 
 ### macOS
 
-1. Close any running interface. Extract the entire `MultiAxisPrinting-Setup-macOS.zip` and keep its contents together.
-2. Open **Install MultiAxisPrinting.app** and complete the Terminal prompts,
-   including Apple's Command Line Tools prompts if requested.
-3. After setup passes, open **MultiAxisPrinting.app** in your Home folder's
-   **Applications** directory (`~/Applications`). This is different from the
-   system-wide `/Applications` directory.
-4. Use **MultiAxisPrinting Instructions.app** there for the local course guide.
+1. Close the interface. Extract the entire `MultiAxisPrinting-Setup-macOS.zip` and keep its contents together.
+2. Choose either entry point:
+   - **Install MultiAxisPrinting.app:** opens Terminal and starts setup.
+   - **Install MultiAxisPrinting.command:** open Terminal, type `bash` followed by a space, drag this file into Terminal, and press Return. This runs the same setup directly through Bash.
+3. If Finder reports **“The file can’t be found”** for the `.app`, use the Terminal method above. Keep the `.app` bundle in place: the sibling `.command` needs its `Contents/Resources/Install.command` script and payload.
+4. Follow the setup prompts, including Apple's Command Line Tools prompts if requested. Both entry points install the same code, dependencies and destination; there is no need to run both.
+5. After setup passes, open **MultiAxisPrinting.app** in your Home folder's **Applications** directory (`~/Applications`), not the installer. **MultiAxisPrinting Instructions.app** there opens the course guide.
+
+For security alerts, use [macOS download help](DOWNLOAD_SECURITY.md#macos). The Terminal entry point does not override a malware, damaged-app or checksum alert.
 
 To find the source/data in Finder, choose **Go → Go to Folder** (**⌘ Shift G**),
 enter `~/.local/share/multiaxisprinting/`, and open `current-app.txt` to find the

@@ -13,6 +13,9 @@ your operating system from the table below.
 | macOS 14+, Apple Silicon or Intel | [MultiAxisPrinting-Setup-macOS.zip](https://github.com/RyanTaoLiu/MultiAxisPrinting/releases/download/interface-course-2026-12-01/MultiAxisPrinting-Setup-macOS.zip) | Extract the whole ZIP, open **Install MultiAxisPrinting.app**, then launch **MultiAxisPrinting.app** from your user Applications folder. |
 | Linux x86-64 | [MultiAxisPrinting-Setup-Linux.sh](https://github.com/RyanTaoLiu/MultiAxisPrinting/releases/download/interface-course-2026-12-01/MultiAxisPrinting-Setup-Linux.sh) | Run `bash MultiAxisPrinting-Setup-Linux.sh` in Terminal, then open **MultiAxisPrinting** from the application menu. |
 
+**Mac installer: two entry points, the same setup.** **Install MultiAxisPrinting.app** is a clickable wrapper that opens Terminal. **Install MultiAxisPrinting.command** runs the same installer through Bash. Both install the same code, dependencies and destination. If Finder reports **“The file can’t be found”** for the `.app`, open Terminal, type `bash` followed by a space, drag **Install MultiAxisPrinting.command** into Terminal, and press Return. Keep the complete extracted folder together: the `.command` uses the installer and payload inside the `.app` bundle. After setup, launch **MultiAxisPrinting.app** from `~/Applications`; that is the installed application, not the installer.
+
+
 Downloads from the interface repository require a GitHub account with access.
 
 Course notes can be refreshed independently; see the course-notes section below.
