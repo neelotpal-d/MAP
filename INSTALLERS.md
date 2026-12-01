@@ -1,5 +1,7 @@
 # Install, launch and locate MultiAxisPrinting
 
+**All-terminal Windows route:** with Git and Conda already installed, [download the source and set up from PowerShell](https://github.com/RyanTaoLiu/MultiAxisPrinting/blob/dev2/WINDOWS_INSTALL.md#download-and-set-up-from-powershell-with-git). Setup downloads the pinned application dependencies; the application EXE and manual ZIP extraction are unnecessary.
+
 **Cannot use the Windows EXE?** Download the [Windows application ZIP](https://github.com/RyanTaoLiu/MultiAxisPrinting/releases/download/interface-windows-course-2026-11-30/application.zip) and follow [terminal setup with an existing Conda installation](https://github.com/RyanTaoLiu/MultiAxisPrinting/blob/dev2/WINDOWS_INSTALL.md#manualsource-fallback).
 
 Choose the installer for your operating system:
