@@ -591,8 +591,8 @@
   },
   {
     "path": "INSTALLERS.md",
-    "bytes": 24439,
-    "sha256": "25c47579a21a35f30f84ff41e50d783e715bfcd87d93fcdde334c61c27e42f4d"
+    "bytes": 24771,
+    "sha256": "0365b1103ee100b64a9bf55e069dca8ebc6b8558cddbade0479c4dfcb47a0c72"
   },
   {
     "path": "LICENSE_STATUS.md",
@@ -836,8 +836,8 @@
   },
   {
     "path": "README.md",
-    "bytes": 10785,
-    "sha256": "aa553786432b03087ed84d27949038aec3833609c42971e3dfd0e85898f6a4cc"
+    "bytes": 11117,
+    "sha256": "7cbb1059566eda67d9f102177f910de4775b7b5e52573abe9f0bee48b73a62a3"
   },
   {
     "path": "THIRD_PARTY_NOTICES.md",
@@ -1158,6 +1158,11 @@
     "path": "ThreeAxisCollisionGenerator/tool_y8_xz25_training_margin04.json",
     "bytes": 143,
     "sha256": "df94e51d66da3050369e6a0db3677e1d22a62c9e26f7529b70be40fd7fa8f76d"
+  },
+  {
+    "path": "WINDOWS_PORTABLE_STEPS.md",
+    "bytes": 8021,
+    "sha256": "1069dbd298423d66bb7555ab02cc212aad4ee49a2f564bcbadbfe297b211c72e"
   },
   {
     "path": "external_projected_pipeline/.gitignore",
