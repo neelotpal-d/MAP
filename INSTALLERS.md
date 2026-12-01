@@ -159,10 +159,12 @@ data are not moved automatically.
 
 ## Manual installation (optional)
 
-Follow this procedure only when choosing the source ZIP instead of an automatic installer. The linked source ZIP contains all four platform profiles.
+Use these steps for an application ZIP, a GitHub dev2 source ZIP or a clone. Already have the files? Use that application folder and skip downloading.
 It creates the application's Python environment and installs its dependencies.
 
 #### Step 1: install Miniforge once
+
+Already have working Anaconda or Miniforge? Skip installing another Conda manager. On Windows without Conda, you can instead use the [automatic Python-download route](https://github.com/RyanTaoLiu/MultiAxisPrinting/blob/dev2/WINDOWS_PORTABLE_STEPS.md).
 
 If `conda --version` already works in your terminal, continue to Step 2.
 Otherwise download the matching installer from the
@@ -199,19 +201,25 @@ In the new terminal, run `conda --version`. A version number confirms that Conda
 is available. These steps follow the
 [official Miniforge instructions](https://github.com/conda-forge/miniforge#install).
 
-#### Step 2: extract the application
+<a id="step-2-extract-the-application"></a>
+#### Step 2: get the application files by ZIP or clone
 
-Choose **application.zip** for the installation route:
+Choose one method. **Already have the application files? Skip downloading and use that folder.**
 
-- **Windows:** [current Windows application ZIP](https://github.com/RyanTaoLiu/MultiAxisPrinting/releases/download/interface-windows-course-2026-11-30/application.zip). This is the
-  terminal alternative to the application EXE; see the [Windows terminal guide](https://github.com/RyanTaoLiu/MultiAxisPrinting/blob/dev2/WINDOWS_INSTALL.md#manualsource-fallback).
-- **macOS/Linux:** [shared manual source ZIP](https://github.com/RyanTaoLiu/MultiAxisPrinting/releases/download/interface-linux-preview-2026-11-27/application.zip).
+| Method | Do this |
+|---|---|
+| Application ZIP | Download [Windows application.zip](https://github.com/RyanTaoLiu/MultiAxisPrinting/releases/download/interface-windows-course-2026-11-30/application.zip) or [macOS/Linux application.zip](https://github.com/RyanTaoLiu/MultiAxisPrinting/releases/download/interface-linux-preview-2026-11-27/application.zip), then extract it. |
+| GitHub source ZIP | In the [interface repository's dev2 branch](https://github.com/RyanTaoLiu/MultiAxisPrinting/tree/dev2), choose **Code > Download ZIP**, or [download the dev2 ZIP](https://github.com/RyanTaoLiu/MultiAxisPrinting/archive/refs/heads/dev2.zip). Extract it. |
+| Git clone | Run the command below in the folder where you keep source code. |
 
-Extract it into a new folder you will keep at the same location.
-These examples use `%USERPROFILE%\MultiAxisPrinting` on Windows and `~/MultiAxisPrinting`
-on Mac/Linux. Open that folder and check that `setup.py`, `launch.py` and
-`MultiAxisPrinting-dev/` are directly inside it. If extraction adds another
-folder level, use that inner folder in the following commands.
+```text
+git clone --depth 1 --single-branch --branch dev2 https://github.com/RyanTaoLiu/MultiAxisPrinting.git
+```
+
+Use the application folder containing `setup.py` and `launch.py`. A GitHub ZIP
+adds an outer `MultiAxisPrinting-dev2` folder; open that inner application folder.
+A clone creates `MultiAxisPrinting` under the current folder. Use its actual path
+in the commands below. Keep existing projects and other installations intact.
 
 For Linux, the supported profile is x86-64 with glibc 2.35+ (for example
 Ubuntu 22.04+), plus a working desktop/OpenGL driver. The default prebuilt
@@ -221,7 +229,7 @@ package for system-library requirements.
 
 #### Step 3: create the environment and install dependencies
 
-Windows — open **Miniforge Prompt**:
+Windows — open **Anaconda Prompt** or **Miniforge Prompt**:
 
 ```cmd
 conda activate base

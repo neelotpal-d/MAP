@@ -60,58 +60,56 @@ and manual/offline installation.
 
 ### Manual/source installation (fallback)
 
-Use these steps only if you choose the source ZIP instead of an automatic installer. The shared source ZIP includes all four platform profiles.
+**1. Already have Anaconda or Miniforge? Skip installing Conda and reuse it.**
+Otherwise, use the [Miniforge instructions](INSTALLERS.md#step-1-install-miniforge-once).
+On Windows, [manual setup with automatic Python download](https://github.com/RyanTaoLiu/MultiAxisPrinting/blob/dev2/WINDOWS_PORTABLE_STEPS.md) is also
+available without an existing Git, Python or Conda installation.
 
-**1. Install Miniforge once.** Download the installer for your OS/CPU from the
-[official Miniforge page](https://github.com/conda-forge/miniforge#install).
-On Windows, open **Miniforge Prompt** after installation. On Mac/Linux, complete
-the shell-initialization prompt, then open a new Terminal. If Conda already works,
-use that installation. [Miniforge installation steps for each OS](INSTALLERS.md#step-1-install-miniforge-once).
+**2. Get the application files: ZIP or clone.**
 
-**2. Download and extract the application.** From the
-[shared manual source download](https://github.com/RyanTaoLiu/MultiAxisPrinting/releases/download/interface-linux-preview-2026-11-27/application.zip),
-download the file named **application.zip**. Extract it to `%USERPROFILE%\MultiAxisPrinting`
-on Windows, or `~/MultiAxisPrinting` on Mac/Linux. The extracted folder must
-contain `setup.py` and `launch.py`. If you choose another folder, use its path
-in the commands below.
+Choose one method. **Already have the application files? Skip downloading and use that folder.**
 
-**3. Create the application environment and launch.** Run the block for your OS:
+| Method | Do this |
+|---|---|
+| Application ZIP | Download [Windows application.zip](https://github.com/RyanTaoLiu/MultiAxisPrinting/releases/download/interface-windows-course-2026-11-30/application.zip) or [macOS/Linux application.zip](https://github.com/RyanTaoLiu/MultiAxisPrinting/releases/download/interface-linux-preview-2026-11-27/application.zip), then extract it. |
+| GitHub source ZIP | In the [interface repository's dev2 branch](https://github.com/RyanTaoLiu/MultiAxisPrinting/tree/dev2), choose **Code > Download ZIP**, or [download the dev2 ZIP](https://github.com/RyanTaoLiu/MultiAxisPrinting/archive/refs/heads/dev2.zip). Extract it. |
+| Git clone | Run the command below in the folder where you keep source code. |
 
-Windows — in **Miniforge Prompt**:
-
-```cmd
-conda activate base
-cd /d "%USERPROFILE%\MultiAxisPrinting"
-python setup.py --device auto
-python launch.py --installed-runtime
+```text
+git clone --depth 1 --single-branch --branch dev2 https://github.com/RyanTaoLiu/MultiAxisPrinting.git
 ```
 
-Linux or macOS — in **Terminal**:
+Use the application folder containing `setup.py` and `launch.py`. A GitHub ZIP
+adds an outer `MultiAxisPrinting-dev2` folder; open that inner application folder.
+A clone creates `MultiAxisPrinting` under the current folder. Use its actual path
+in the commands below. Keep existing projects and other installations intact.
 
-```bash
-conda activate base
-cd "$HOME/MultiAxisPrinting"
+**3. Create the application environment.** Open **Anaconda Prompt / Miniforge Prompt**
+on Windows, or your Conda-enabled **Terminal** on Mac/Linux. Run `conda activate base`,
+then change to the application folder you downloaded or cloned.
+
+For example, use `cd /d "%USERPROFILE%\MultiAxisPrinting"` in Windows Command Prompt,
+or `cd "$HOME/MultiAxisPrinting"` on Mac/Linux. Replace that path if your files are elsewhere.
+
+```text
 python setup.py --device auto
-python launch.py --installed-runtime
 ```
 
-**`setup.py` creates the application environment for you.** It installs the
-profile's Python 3.10, pinned dependencies and matching MAP backends, then checks
-the installation. Application dependencies go into this folder's `.runtime/`,
-separately from Conda's `base` environment. Windows/Linux select usable CUDA
-or CPU fallback; Mac profiles use CPU. Continue to launch after setup reports
-**Setup passed**. Platform prerequisites are listed in the package's `INSTALL.md`.
+Already set up this folder's runtime? Use `python setup.py --check-only --device auto`
+instead. Wait for **Setup passed**. Setup creates a separate application environment
+and installs/checks its dependencies and native accelerators automatically. If it
+fails, stop and keep the existing files and error output.
 
-**4. Launch on later visits.** Open the same terminal, activate `base`, change
-to the same application folder, and run only:
+**4. Launch.** After setup passes, run:
 
 ```text
 python launch.py --installed-runtime
 ```
 
-You do not need to repeat setup. The launcher uses the recorded application
-environment. See the [manual setup guide](INSTALLERS.md#manual-installation-optional)
-for explicit Conda activation, installation checks and common setup messages. Close the interface before running setup, checks or repair.
+On later visits, activate `base`, change to the same application folder and run
+only the launch command. Skip downloading and setup after a successful installation.
+See [manual setup details](INSTALLERS.md#manual-installation-optional) and
+[simple Windows steps](https://github.com/RyanTaoLiu/MultiAxisPrinting/blob/dev2/WINDOWS_INSTALL.md#manual-setup). Keep the application/runtime at their original paths.
 
 
 For backend-only development or component CLIs, keep the component folders as
