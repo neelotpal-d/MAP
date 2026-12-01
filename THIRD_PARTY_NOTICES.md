@@ -13,12 +13,12 @@
   refers to assembly/export code, not ownership of Bambu firmware, metadata,
   presets or logos. The A1 reference archive and H2D templates are required
   packaging inputs, not generated user print jobs.
-- `MultiAxisPrinting-dev/`: existing upstream interface code/resources; existing
-  notices retained. Upstream repository/author/licence details must be completed
-  by the maintainer. No new sole-author claim is attached to this directory.
+- The companion GUI and FEA application is distributed separately by
+  [Vector3DP](https://github.com/RyanTaoLiu/Vector3DP). Its original interface
+  authorship and component notices are retained in that application.
 - Dependencies are installed separately and retain their own licences. They
   include Qt/PyQt, PyQtAds, NumPy/SciPy, PyVista/VTK, PyMeshLab, libigl,
-  Shapely/GEOS, TetGen, Torch, and the packages in `environment.yml`.
+  Shapely/GEOS, TetGen, Torch, and the packages required by each component README.
 
 Repository attribution does not grant a blanket licence or transfer
 third-party rights. See `LICENSE_STATUS.md`.

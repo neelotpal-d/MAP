@@ -2,7 +2,7 @@
 
 Backend components and their integration: [MAP](https://github.com/neelotpal-d/MAP).
 
-The GUI and existing FEA implementation retain their upstream authorship:
+The separately distributed GUI and FEA application is maintained in [Vector3DP](https://github.com/RyanTaoLiu/Vector3DP). Its original interface authorship is retained. Historical source baseline:
 https://github.com/RyanTaoLiu/MultiAxisPrinting/tree/dev2
 
 This repository reference does not reassign ownership of upstream or third-party

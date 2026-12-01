@@ -11,8 +11,8 @@
   },
   {
     "path": "AUTHORS.md",
-    "bytes": 397,
-    "sha256": "4525cbe4602a54d2314b36d84d648c050feec9a8ae3e57b267b1cface1467e09"
+    "bytes": 520,
+    "sha256": "7c2ab7a71daa739c681addf6b0007c2631841ab059a636dbde7eec37020fe50c"
   },
   {
     "path": "CurvedSupportGenerator/AUTHORS.md",
@@ -591,18 +591,18 @@
   },
   {
     "path": "INSTALLERS.md",
-    "bytes": 25474,
-    "sha256": "4661267e9196672f9131960d114c7799c701341d52e2146880e8154faedfe802"
+    "bytes": 1776,
+    "sha256": "efd804a0ea23a684a23e001c481aff93be3c72069d9c689a65cf52f27862ecfb"
   },
   {
     "path": "LICENSE_STATUS.md",
-    "bytes": 909,
-    "sha256": "d526084f309032a7613dab330876b3592390deaa7053b2425bd7e3e9148162c0"
+    "bytes": 613,
+    "sha256": "eed239bced05913e6b63eeea48e1295a5d8ecc871e17701ae6a6e0011d2f688e"
   },
   {
     "path": "MAP_BACKEND_NOTICES.md",
-    "bytes": 3117,
-    "sha256": "0b67107e5bd3719c58ca1a39dbd37690c3637c91a0de2782bce5856410f4f1f2"
+    "bytes": 2469,
+    "sha256": "cc466b4965d6f0eed1f18fd96afb70060eab1a886dd143a6f3881e73667316a2"
   },
   {
     "path": "MAP_BACKEND_RELEASE.json",
@@ -836,13 +836,13 @@
   },
   {
     "path": "README.md",
-    "bytes": 11317,
-    "sha256": "e1c7590d8f6b08bce563421af15dd746be471356f9464556cd1f17df30b55e7f"
+    "bytes": 1869,
+    "sha256": "04eca1ad7cfb608df7c8899ad490e44648753eda0e24d8db8f3ab3750ffb61de"
   },
   {
     "path": "THIRD_PARTY_NOTICES.md",
-    "bytes": 1525,
-    "sha256": "a5b7c6e388d168c79274e047728f8bb3fd27ebf7164ad115c10adf951d70a9e6"
+    "bytes": 1516,
+    "sha256": "262cb5fa481e931b3537b6bb133927ac58b1d276bf72440b37f68cd249fd9b63"
   },
   {
     "path": "ThreeAxisCollisionGenerator/.gitignore",
@@ -1161,8 +1161,8 @@
   },
   {
     "path": "WINDOWS_PORTABLE_STEPS.md",
-    "bytes": 8600,
-    "sha256": "e2fb2828666ba0bfbc1bb9b633b0de2155f9cfe7ae9b71bb63db244cbf6a87cc"
+    "bytes": 303,
+    "sha256": "7f17d7f6cd32ccccf77e3d702d44683a9fb251f90958518adad6a58052f8b4c4"
   },
   {
     "path": "external_projected_pipeline/.gitignore",
@@ -1181,8 +1181,8 @@
   },
   {
     "path": "external_projected_pipeline/README.md",
-    "bytes": 8591,
-    "sha256": "d00e91f805aa10502df9895b4e1afea27b1ce656675b5ec51135e807337c0b0d"
+    "bytes": 8640,
+    "sha256": "73116f7c877df4c77770ed6a2d75c1baf00f956a50521a1ae80d43ce8e5eccb2"
   },
   {
     "path": "external_projected_pipeline/__init__.py",

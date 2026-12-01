@@ -22,7 +22,7 @@ python -m external_projected_pipeline doctor
 
 Or call `python C:\path\external_projected_pipeline\pipeline_cli.py ...` from
 any directory. For the integrated interface, use the combined environment described
-in [Windows CUDA setup](../WINDOWS_CUDA_SETUP.md). Standalone use can select any
+in [Vector3DP Windows setup](https://github.com/RyanTaoLiu/Vector3DP/blob/main/WINDOWS_INSTALL.md). Standalone use can select any
 Python environment containing the required dependencies.
 Nothing installs dependencies automatically. Required packages are listed in
 `requirements.txt`; `tested_dependencies.json` records the build environment.

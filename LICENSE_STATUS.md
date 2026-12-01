@@ -1,15 +1,9 @@
-# Licence information to complete before public release
+# Licence information
 
-The source snapshot did not contain a project-wide licence or a verified licence
-for the original interface. This package preserves existing notices and adds
-the identified SIREN MIT and Bambu AGPL licence texts; it does not choose a new
-licence for the author's other work or override existing terms.
+This backend repository preserves the component licence texts and third-party notices supplied with its source. No additional project-wide licence is declared here.
 
-- Project licence: <!-- maintainer: select applicable licence / add LICENSE -->
-- Original interface provenance and licence: <!-- maintainer: add verified details -->
-- Resource/logo and printer-reference redistribution details: <!-- add details -->
+- SIREN-PyTorch retains its MIT licence.
+- Bambu-derived code retains its declared AGPL-3.0 terms and attribution.
+- Printer-reference inputs retain their vendor metadata and notices.
 
-The Bambu-derived sizing module already declares AGPL-3.0. Its attribution and
-terms remain applicable. This source layout is prepared for version control;
-public-release licensing metadata remains incomplete until the maintainer fills
-these items. No GitHub repository has been created or pushed.
+See [THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md) and the licence files under `third_party/` for component details. The companion GUI and FEA application is maintained separately in [Vector3DP](https://github.com/RyanTaoLiu/Vector3DP).

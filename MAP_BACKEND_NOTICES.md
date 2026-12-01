@@ -3,7 +3,7 @@
 Backend algorithms and integration: https://github.com/neelotpal-d/MAP
 These are the exact five tested backend component folders, including recorded
 maintenance patches. No GUI source, training checkpoints or user jobs are included.
-The companion interface and existing FEA retain their MultiAxisPrinting authorship:
+The companion GUI and FEA application is maintained in [Vector3DP](https://github.com/RyanTaoLiu/Vector3DP) and retains its original interface authorship. Historical source baseline:
 https://github.com/RyanTaoLiu/MultiAxisPrinting/tree/dev2
 
 The files in this release asset are authoritative; the release tag is a repository
@@ -27,29 +27,16 @@ No new blanket licence or reassignment of third-party ownership is made.
   refers to assembly/export code, not ownership of Bambu firmware, metadata,
   presets or logos. The A1 reference archive and H2D templates are required
   packaging inputs, not generated user print jobs.
-- `MultiAxisPrinting-dev/`: existing upstream interface code/resources; existing
-  notices retained. Upstream repository/author/licence details must be completed
-  by the maintainer. No new sole-author claim is attached to this directory.
+- The companion GUI and FEA application is distributed separately by
+  [Vector3DP](https://github.com/RyanTaoLiu/Vector3DP). Its original interface
+  authorship and component notices are retained in that application.
 - Dependencies are installed separately and retain their own licences. They
   include Qt/PyQt, PyQtAds, NumPy/SciPy, PyVista/VTK, PyMeshLab, libigl,
-  Shapely/GEOS, TetGen, Torch, and the packages in `environment.yml`.
+  Shapely/GEOS, TetGen, Torch, and the packages required by each component README.
 
 Repository attribution does not grant a blanket licence or transfer
 third-party rights. See `LICENSE_STATUS.md`.
 
+## Licence information
 
-# Licence information to complete before public release
-
-The source snapshot did not contain a project-wide licence or a verified licence
-for the original interface. This package preserves existing notices and adds
-the identified SIREN MIT and Bambu AGPL licence texts; it does not choose a new
-licence for the author's other work or override existing terms.
-
-- Project licence: <!-- maintainer: select applicable licence / add LICENSE -->
-- Original interface provenance and licence: <!-- maintainer: add verified details -->
-- Resource/logo and printer-reference redistribution details: <!-- add details -->
-
-The Bambu-derived sizing module already declares AGPL-3.0. Its attribution and
-terms remain applicable. This source layout is prepared for version control;
-public-release licensing metadata remains incomplete until the maintainer fills
-these items. No GitHub repository has been created or pushed.
+See [LICENSE_STATUS.md](LICENSE_STATUS.md) and the retained component licence texts. No additional project-wide licence is assigned by this notice.
