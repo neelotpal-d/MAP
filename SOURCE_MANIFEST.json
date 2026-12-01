@@ -1161,8 +1161,8 @@
   },
   {
     "path": "WINDOWS_PORTABLE_STEPS.md",
-    "bytes": 7876,
-    "sha256": "9eecc2c40280a2eb3ffefe3c81b5bbcc5914897afd2346a6baa78e1072027720"
+    "bytes": 7942,
+    "sha256": "176decc3bdc3067d4be50013fb2e1174227d74b754c2474800c2e90b0cd15268"
   },
   {
     "path": "external_projected_pipeline/.gitignore",

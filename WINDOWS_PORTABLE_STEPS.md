@@ -111,6 +111,8 @@ if ($LASTEXITCODE -ne 0) { throw "Bootstrap Python verification failed. Stop her
 
 **5. Set up the application. If its environment exists, check it instead of reinstalling.**
 
+Setup installs and checks the native accelerators automatically.
+
 Use the default runtime created by this recipe. For an earlier custom runtime,
 use its original `--prefix` with `--check-only` instead. Wait for **Setup passed**.
 
