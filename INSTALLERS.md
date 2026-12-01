@@ -1,11 +1,5 @@
 # Install, launch and locate MultiAxisPrinting
 
-**No Git, Python or Conda installed?** Follow [portable Windows setup](https://github.com/RyanTaoLiu/MultiAxisPrinting/blob/dev2/WINDOWS_PORTABLE_STEPS.md): download the application ZIP, then use the numbered commands to download micromamba, create Python and set up the environment without the application or Miniforge installer.
-
-**All-terminal Windows route:** with Git and Conda already installed, [download the source and set up from PowerShell](https://github.com/RyanTaoLiu/MultiAxisPrinting/blob/dev2/WINDOWS_INSTALL.md#download-and-set-up-from-powershell-with-git). Setup downloads the pinned application dependencies; the application EXE and manual ZIP extraction are unnecessary.
-
-**Cannot use the Windows EXE?** Download the [Windows application ZIP](https://github.com/RyanTaoLiu/MultiAxisPrinting/releases/download/interface-windows-course-2026-11-30/application.zip) and follow [terminal setup with an existing Conda installation](https://github.com/RyanTaoLiu/MultiAxisPrinting/blob/dev2/WINDOWS_INSTALL.md#manualsource-fallback).
-
 Choose the installer for your operating system:
 
 | Platform | Download |
@@ -56,6 +50,10 @@ To find the installed source, right-click the application shortcut and open
 EXE takes you to the installation base, not necessarily the versioned source.
 For the default base, paste `%LOCALAPPDATA%\MultiAxisPrinting` into File
 Explorer's address bar, then open the appropriate `versions` folder.
+
+#### Alternative Windows setup
+
+If the Windows EXE cannot be used, follow the [portable setup steps](https://github.com/RyanTaoLiu/MultiAxisPrinting/blob/dev2/WINDOWS_PORTABLE_STEPS.md). This separate guide includes downloads and numbered commands without requiring an existing Git, Python or Conda installation.
 
 ### macOS
 

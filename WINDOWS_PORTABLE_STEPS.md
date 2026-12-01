@@ -1,5 +1,7 @@
 # Windows setup without the application or Miniforge installer
 
+For normal Windows installation, use the [recommended EXE installer](https://github.com/RyanTaoLiu/MultiAxisPrinting/releases/download/interface-windows-course-2026-11-30/MultiAxisPrinting-Setup-Windows.exe). Use this separate guide when that installer cannot be used.
+
 Follow these numbered steps in order. They use a portable **micromamba** manager
 to download Python and create the application environment. Git, an existing
 Python installation and an existing Conda installation are not required.
