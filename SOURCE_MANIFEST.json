@@ -591,8 +591,8 @@
   },
   {
     "path": "INSTALLERS.md",
-    "bytes": 24037,
-    "sha256": "d41cc7c916962299be7ea9ddd9eba1c32739c2f86c12b90ed22a2dcc08be8405"
+    "bytes": 24289,
+    "sha256": "118f667f87adf2910f1b6d290fbf5f9938a52e8ea15b8532a8e375bb9c21e80d"
   },
   {
     "path": "LICENSE_STATUS.md",
@@ -836,8 +836,8 @@
   },
   {
     "path": "README.md",
-    "bytes": 10069,
-    "sha256": "d070d60c69b70683822049c144b56bb440137f678c6666ef649f905f322efee3"
+    "bytes": 10192,
+    "sha256": "c9b4bd358ad3cd123f19d1e1b2fd4ef06db45ae49edcfb16c45e0f3336e56033"
   },
   {
     "path": "THIRD_PARTY_NOTICES.md",
@@ -1161,8 +1161,8 @@
   },
   {
     "path": "WINDOWS_PORTABLE_STEPS.md",
-    "bytes": 8291,
-    "sha256": "cdf05e9acc4d8b98618d54658a076f4999348458899efae585e9e8a84536b874"
+    "bytes": 7876,
+    "sha256": "9eecc2c40280a2eb3ffefe3c81b5bbcc5914897afd2346a6baa78e1072027720"
   },
   {
     "path": "external_projected_pipeline/.gitignore",

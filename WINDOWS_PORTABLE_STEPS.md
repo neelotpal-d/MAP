@@ -1,33 +1,29 @@
-# Windows setup without the application or Miniforge installer
+# Manual setup: download Python automatically
 
-For normal Windows installation, use the [recommended EXE installer](https://github.com/RyanTaoLiu/MultiAxisPrinting/releases/download/interface-windows-course-2026-11-30/MultiAxisPrinting-Setup-Windows.exe). Use this separate guide when that installer cannot be used.
+Use the [EXE installer](https://github.com/RyanTaoLiu/MultiAxisPrinting/releases/download/interface-windows-course-2026-11-30/MultiAxisPrinting-Setup-Windows.exe) for the simplest setup.
+Already have Anaconda or Miniforge? Use the [existing-Conda steps](https://github.com/RyanTaoLiu/MultiAxisPrinting/blob/dev2/WINDOWS_INSTALL.md#manual-setup)
+and skip this Python-download route.
 
-Follow these numbered steps in order. They use a portable **micromamba** manager
-to download Python and create the application environment. Git, an existing
-Python installation and an existing Conda installation are not required.
+Otherwise, follow the steps below in one **PowerShell** window. Expand each
+command box when you reach it, then copy its commands. Download checks run
+automatically; no checksum knowledge is needed.
 
-This route avoids the MultiAxisPrinting and Miniforge installer EXEs. It still
-runs Windows programs, including `micromamba.exe` and `python.exe`. Windows or
-organization policy can block those too; if it does, keep the error and ask IT
-to approve the components. These steps do not disable protections or change
-PowerShell execution policy. See [download/security guidance](https://github.com/RyanTaoLiu/MultiAxisPrinting/blob/dev2/DOWNLOAD_SECURITY.md).
+**1. Get the application files. Already have them? Skip this step.**
 
-Use Windows x86-64. Do not move an environment after creating it. Keep all
-existing projects, model inputs, checkpoints, outputs and earlier installations.
+Use [application.zip](https://github.com/RyanTaoLiu/MultiAxisPrinting/releases/download/interface-windows-course-2026-11-30/application.zip), the [GitHub dev2 source ZIP](https://github.com/RyanTaoLiu/MultiAxisPrinting/archive/refs/heads/dev2.zip),
+or an existing `dev2` clone. Extract a ZIP and locate the folder containing
+`setup.py` and `launch.py`. See [all three download methods](https://github.com/RyanTaoLiu/MultiAxisPrinting/blob/dev2/WINDOWS_INSTALL.md#manual-setup).
+GitHub may ask you to sign in.
 
-**1. Download the application ZIP. If you already have this same ZIP, skip the download.**
+**2. Open PowerShell and choose your folders.**
 
-Open [application.zip](https://github.com/RyanTaoLiu/MultiAxisPrinting/releases/download/interface-windows-course-2026-11-30/application.zip)
-in your browser and save it in **Downloads**. Sign into GitHub with an account
-that has access to the interface repository if requested. The named release is
-[Windows course release, 30 November 2026](https://github.com/RyanTaoLiu/MultiAxisPrinting/releases/tag/interface-windows-course-2026-11-30).
+If you already extracted a source ZIP or cloned the repository, change
+`$appFolder` below to that existing application folder. Otherwise leave the
+example path. If your downloaded application ZIP has a different filename,
+change `$sourceZip` too. Keep the same PowerShell window open.
 
-The browser download handles repository access; the remaining steps download
-the public manager and environment packages automatically. Do not download or
-run either installer EXE. If you already extracted this release completely,
-use that application folder in step 2 and skip step 3.
-
-**2. Open PowerShell and set your folders.**
+<details>
+<summary>Copy the folder commands</summary>
 
 ```powershell
 $ErrorActionPreference = "Stop"
@@ -39,12 +35,16 @@ New-Item -ItemType Directory -Path $toolsFolder -Force | Out-Null
 $env:MAMBA_ROOT_PREFIX = Join-Path $toolsFolder "mamba-root"
 ```
 
-Choose a new base folder for a new installation. If the browser saved a name
-such as `application (1).zip`, change `$sourceZip` to that actual path. To reuse
-a completed application extraction, change `$appFolder` to its existing path.
-Keep the same PowerShell window open for the following steps.
+</details>
 
-**3. Verify and extract the application. If extraction already completed, skip this step.**
+
+**3. Extract application.zip only if it has not been extracted yet.**
+
+Already extracted it, used GitHub's source ZIP, or cloned? **Skip this step.**
+The commands here are specifically for the named release's `application.zip`.
+
+<details>
+<summary>Copy the release ZIP extraction commands</summary>
 
 ```powershell
 if (Test-Path -LiteralPath $appFolder) {
@@ -57,11 +57,16 @@ if ((Get-FileHash -LiteralPath $sourceZip -Algorithm SHA256).Hash -ne $expectedA
 Expand-Archive -LiteralPath $sourceZip -DestinationPath $appFolder
 ```
 
-Check that `setup.py` and `launch.py` are directly inside `$appFolder`.
-An existing directory alone is not evidence of a complete extraction. If a
-previous extraction was interrupted, retain it and choose a new destination.
+</details>
 
-**4. Download portable micromamba. Existing verified downloads are reused.**
+
+**4. Download Python. Already completed these steps? The commands reuse and check it.**
+
+Run both command boxes in order. They download a small portable environment
+manager and let it create Python. No Git, Python or Conda installation is required.
+
+<details>
+<summary>Copy the manager download commands</summary>
 
 ```powershell
 $mambaArchive = Join-Path $toolsFolder "micromamba-2.10.0-0-win-64.tar.bz2"
@@ -81,13 +86,11 @@ if ((Get-FileHash -LiteralPath $mambaExe -Algorithm SHA256).Hash -ne "f8b4284bd4
 }
 ```
 
-This uses the official [micromamba release](https://github.com/mamba-org/micromamba-releases/releases/tag/2.10.0-0).
-The archive and program hashes are checked before execution. Windows `tar.exe`
-must be available; if it is missing, stop and ask for the supported Windows tool.
-The [official Windows instructions](https://mamba.readthedocs.io/en/latest/installation/micromamba-installation.html#windows)
-describe this portable-manager approach. No shell initialization is needed here.
+</details>
 
-**5. Let micromamba download a small bootstrap Python. Skip creation if that environment already exists and passes its check.**
+
+<details>
+<summary>Copy the Python download commands</summary>
 
 ```powershell
 $bootstrapPrefix = Join-Path $toolsFolder "bootstrap-python"
@@ -103,15 +106,16 @@ if (-not (Test-Path -LiteralPath $bootstrapPython)) {
 if ($LASTEXITCODE -ne 0) { throw "Bootstrap Python verification failed. Stop here." }
 ```
 
-This small Python runs setup. The application's separate runtime is created
-in the next step. Packages and caches remain in the chosen folders; the commands
-do not install Miniforge or modify the system Python.
+</details>
 
-**6. Download and set up the application environment. If it exists, verify it instead of reinstalling dependencies.**
 
-Use this default-prefix step for a new installation following this recipe.
-If reusing an installation with a custom runtime prefix, use that original
-`--prefix` with `--check-only` instead.
+**5. Set up the application. If its environment exists, check it instead of reinstalling.**
+
+Use the default runtime created by this recipe. For an earlier custom runtime,
+use its original `--prefix` with `--check-only` instead. Wait for **Setup passed**.
+
+<details>
+<summary>Copy the application setup commands</summary>
 
 ```powershell
 Set-Location -LiteralPath $appFolder
@@ -123,29 +127,51 @@ if (Test-Path -LiteralPath ".runtime\win-64") {
 if ($LASTEXITCODE -ne 0) { throw "Application setup or verification failed. Keep the output and stop here." }
 ```
 
-Wait for **Setup passed**. Setup downloads the locked backend when needed,
-creates the application runtime, downloads pinned dependencies and checks native
-helpers and Qt. Auto selects usable NVIDIA CUDA or CPU fallback. Use `--device cpu`
-instead of `--device auto` for deliberate CPU use. No separate MSVC or CUDA Toolkit
-is required by this Windows release. A GPU driver is not installed by these steps.
+</details>
 
-If any step fails, keep its files and terminal output. Do not delete environments
-or repeatedly install over an incomplete attempt.
 
-**7. Launch. If this copy is already open, skip launching it again.**
+**6. Launch. If this copy is already open, skip this step.**
+
+<details>
+<summary>Copy the launch command</summary>
 
 ```powershell
 & $bootstrapPython -I -B launch.py --installed-runtime
 ```
 
-Choose **Help > Course Instructions** in the interface. For later launches, set
-the folder variables again, change to `$appFolder` and run the launch command;
-skip downloads and setup after a successful installation. Keep all folders at
-their original paths.
+</details>
 
-Course-note changes remain independent of installers: see
-[refreshing the course source](https://github.com/RyanTaoLiu/MultiAxisPrinting/blob/dev2/COURSE_NOTES.md).
 
-The package and command structure have been checked; this portable sequence has
-not yet been verified by a fresh dependency installation on Windows. Package
-integrity checks are separate from that test and from physical printing.
+Choose **Help > Course Instructions**. On later visits, set the same folder
+variables, change to `$appFolder` and run the launch command. Skip downloads
+and setup after a successful installation. Keep the folders at their original paths.
+
+If a command fails, stop and keep the error output and existing files.
+
+<details>
+<summary>Download checks, troubleshooting and technical details</summary>
+
+This route uses official [portable micromamba](https://mamba.readthedocs.io/en/latest/installation/micromamba-installation.html#windows)
+and creates a small Python to run the existing application setup. Setup then
+downloads the locked backend when needed, pinned dependencies and the application
+runtime. Windows x86-64 and `tar.exe` are required. Use `--device cpu` instead of
+`--device auto` for deliberate CPU use. This Windows release requires no separate
+MSVC or CUDA Toolkit; a GPU driver is not installed here.
+
+The commands check the release ZIP and portable-manager downloads automatically.
+The release ZIP hash applies only to the named `application.zip`, not to GitHub's
+source ZIP. Packages, caches and earlier attempts are retained. Do not delete
+or repeatedly install over a failed environment.
+
+Micromamba and Python are still Windows programs. If Windows or organization
+policy blocks them, stop and ask IT to approve the components. These instructions
+do not disable protections or change PowerShell execution policy. See
+[download/security help](https://github.com/RyanTaoLiu/MultiAxisPrinting/blob/dev2/DOWNLOAD_SECURITY.md).
+
+Command syntax, package hashes and setup dry-runs were checked. A fresh portable
+dependency installation has not yet been verified; do not treat those checks as
+a fresh-install or physical-printing test. See the release verification records.
+
+Course notes update independently: [refresh the course source](https://github.com/RyanTaoLiu/MultiAxisPrinting/blob/dev2/COURSE_NOTES.md).
+
+</details>

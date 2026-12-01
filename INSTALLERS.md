@@ -2,6 +2,8 @@
 
 Choose the installer for your operating system:
 
+For Windows: [EXE setup (recommended)](https://github.com/RyanTaoLiu/MultiAxisPrinting/blob/dev2/WINDOWS_INSTALL.md#exe-installer-recommended) or [manual setup](https://github.com/RyanTaoLiu/MultiAxisPrinting/blob/dev2/WINDOWS_INSTALL.md#manual-setup).
+
 | Platform | Download |
 |---|---|
 | Windows x86-64 | [MultiAxisPrinting-Setup-Windows.exe](https://github.com/RyanTaoLiu/MultiAxisPrinting/releases/download/interface-windows-course-2026-11-30/MultiAxisPrinting-Setup-Windows.exe) |
@@ -51,9 +53,10 @@ EXE takes you to the installation base, not necessarily the versioned source.
 For the default base, paste `%LOCALAPPDATA%\MultiAxisPrinting` into File
 Explorer's address bar, then open the appropriate `versions` folder.
 
-#### Alternative Windows setup
+<a id="alternative-windows-setup"></a>
+#### Manual setup
 
-If the Windows EXE cannot be used, follow the [portable setup steps](https://github.com/RyanTaoLiu/MultiAxisPrinting/blob/dev2/WINDOWS_PORTABLE_STEPS.md). This separate guide includes downloads and numbered commands without requiring an existing Git, Python or Conda installation.
+Follow [manual setup](https://github.com/RyanTaoLiu/MultiAxisPrinting/blob/dev2/WINDOWS_INSTALL.md#manual-setup). Already have Conda? Reuse it. Already have the application ZIP, a GitHub dev2 source ZIP or a clone? Use that folder and skip downloading.
 
 ### macOS
 
