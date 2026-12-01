@@ -8,9 +8,9 @@ For Windows: [EXE setup (recommended)](https://github.com/RyanTaoLiu/MultiAxisPr
 
 | Platform | Download |
 |---|---|
-| Windows x86-64 | [MultiAxisPrinting-Setup-Windows.exe](https://github.com/RyanTaoLiu/MultiAxisPrinting/releases/download/interface-windows-course-2026-11-30/MultiAxisPrinting-Setup-Windows.exe) |
-| macOS 14+, Apple Silicon or Intel | [MultiAxisPrinting-Setup-macOS.zip](https://github.com/RyanTaoLiu/MultiAxisPrinting/releases/download/interface-preview-2026-11-27-r2/MultiAxisPrinting-Setup-macOS.zip) |
-| Linux x86-64 | [MultiAxisPrinting-Setup-Linux.sh](https://github.com/RyanTaoLiu/MultiAxisPrinting/releases/download/interface-linux-preview-2026-11-27/MultiAxisPrinting-Setup-Linux.sh) |
+| Windows x86-64 | [MultiAxisPrinting-Setup-Windows.exe](https://github.com/RyanTaoLiu/MultiAxisPrinting/releases/download/interface-course-2026-12-01/MultiAxisPrinting-Setup-Windows.exe) |
+| macOS 14+, Apple Silicon or Intel | [MultiAxisPrinting-Setup-macOS.zip](https://github.com/RyanTaoLiu/MultiAxisPrinting/releases/download/interface-course-2026-12-01/MultiAxisPrinting-Setup-macOS.zip) |
+| Linux x86-64 | [MultiAxisPrinting-Setup-Linux.sh](https://github.com/RyanTaoLiu/MultiAxisPrinting/releases/download/interface-course-2026-12-01/MultiAxisPrinting-Setup-Linux.sh) |
 
 The packages install one interface with five backend component folders. The
 backends are modules used by the interface, not five separate desktop applications.
@@ -83,7 +83,7 @@ For a custom base, use its `current-app.txt`. The launcher `.app` in
 
 ### Linux installer
 
-Download [MultiAxisPrinting-Setup-Linux.sh](https://github.com/RyanTaoLiu/MultiAxisPrinting/releases/download/interface-linux-preview-2026-11-27/MultiAxisPrinting-Setup-Linux.sh), open Terminal, and run:
+Download [MultiAxisPrinting-Setup-Linux.sh](https://github.com/RyanTaoLiu/MultiAxisPrinting/releases/download/interface-course-2026-12-01/MultiAxisPrinting-Setup-Linux.sh), open Terminal, and run:
 
 ```bash
 bash "$HOME/Downloads/MultiAxisPrinting-Setup-Linux.sh"
@@ -405,7 +405,7 @@ Python/dependency installation can still require network access; supplying backe
 source alone is not a complete offline installer.
 
 Check downloads against the `SHA256SUMS.txt` from their own release. Read the
-[Windows verification](https://github.com/RyanTaoLiu/MultiAxisPrinting/releases/download/interface-windows-course-2026-11-30/VERIFICATION.json) · [macOS verification](https://github.com/RyanTaoLiu/MultiAxisPrinting/releases/download/interface-preview-2026-11-27-r2/VERIFICATION.json) or
-[Linux verification record](https://github.com/RyanTaoLiu/MultiAxisPrinting/releases/download/interface-linux-preview-2026-11-27/VERIFICATION.json) for that artifact's
+[Windows verification](https://github.com/RyanTaoLiu/MultiAxisPrinting/releases/download/interface-course-2026-12-01/VERIFICATION.json) · [macOS verification](https://github.com/RyanTaoLiu/MultiAxisPrinting/releases/download/interface-course-2026-12-01/VERIFICATION.json) or
+[Linux verification record](https://github.com/RyanTaoLiu/MultiAxisPrinting/releases/download/interface-course-2026-12-01/VERIFICATION.json) for that artifact's
 tested scope. Use the named `application.zip` and its locked backend ZIP when
 matching source to a release. Included authorship and third-party notices apply.

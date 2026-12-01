@@ -9,9 +9,9 @@ your operating system from the table below.
 
 | Platform | Package | Start |
 |---|---|---|
-| Windows x86-64 | [MultiAxisPrinting-Setup-Windows.exe](https://github.com/RyanTaoLiu/MultiAxisPrinting/releases/download/interface-windows-course-2026-11-30/MultiAxisPrinting-Setup-Windows.exe) (recommended) · [Manual setup](https://github.com/RyanTaoLiu/MultiAxisPrinting/blob/dev2/WINDOWS_INSTALL.md#manual-setup) | Open the EXE, choose **Install / Check**, then **Launch interface**. |
-| macOS 14+, Apple Silicon or Intel | [MultiAxisPrinting-Setup-macOS.zip](https://github.com/RyanTaoLiu/MultiAxisPrinting/releases/download/interface-preview-2026-11-27-r2/MultiAxisPrinting-Setup-macOS.zip) | Extract the whole ZIP, open **Install MultiAxisPrinting.app**, then launch **MultiAxisPrinting.app** from your user Applications folder. |
-| Linux x86-64 | [MultiAxisPrinting-Setup-Linux.sh](https://github.com/RyanTaoLiu/MultiAxisPrinting/releases/download/interface-linux-preview-2026-11-27/MultiAxisPrinting-Setup-Linux.sh) | Run `bash MultiAxisPrinting-Setup-Linux.sh` in Terminal, then open **MultiAxisPrinting** from the application menu. |
+| Windows x86-64 | [MultiAxisPrinting-Setup-Windows.exe](https://github.com/RyanTaoLiu/MultiAxisPrinting/releases/download/interface-course-2026-12-01/MultiAxisPrinting-Setup-Windows.exe) (recommended) · [Manual setup](https://github.com/RyanTaoLiu/MultiAxisPrinting/blob/dev2/WINDOWS_INSTALL.md#manual-setup) | Open the EXE, choose **Install / Check**, then **Launch interface**. |
+| macOS 14+, Apple Silicon or Intel | [MultiAxisPrinting-Setup-macOS.zip](https://github.com/RyanTaoLiu/MultiAxisPrinting/releases/download/interface-course-2026-12-01/MultiAxisPrinting-Setup-macOS.zip) | Extract the whole ZIP, open **Install MultiAxisPrinting.app**, then launch **MultiAxisPrinting.app** from your user Applications folder. |
+| Linux x86-64 | [MultiAxisPrinting-Setup-Linux.sh](https://github.com/RyanTaoLiu/MultiAxisPrinting/releases/download/interface-course-2026-12-01/MultiAxisPrinting-Setup-Linux.sh) | Run `bash MultiAxisPrinting-Setup-Linux.sh` in Terminal, then open **MultiAxisPrinting** from the application menu. |
 
 Downloads from the interface repository require a GitHub account with access.
 
@@ -23,7 +23,7 @@ Conda/Python separately or activate an environment manually. Mac setup may reque
 Apple Command Line Tools. Windows/Linux use verified prebuilt native accelerators
 and select usable NVIDIA CUDA with CPU fallback; Mac profiles use CPU.
 
-Linux download: [installer and installation notes](https://github.com/RyanTaoLiu/MultiAxisPrinting/releases/tag/interface-linux-preview-2026-11-27).
+Linux download: [installer and installation notes](https://github.com/RyanTaoLiu/MultiAxisPrinting/releases/tag/interface-course-2026-12-01).
 Run `bash "$HOME/Downloads/MultiAxisPrinting-Setup-Linux.sh"` using the path to
 your downloaded file. See [Linux setup details](INSTALLERS.md#linux-installer).
 
@@ -33,8 +33,8 @@ Setup obtains the fixed, hash-verified [MAP backend release](https://github.com/
 automatically and reuses verified installed source on later launches. No manual
 backend copying is needed for normal installation. For local ZIP/offline-source
 options, use the [backend guide](https://github.com/RyanTaoLiu/MultiAxisPrinting/blob/dev2/MAP_BACKEND_DOWNLOAD.md).
-See the matching [Windows verification](https://github.com/RyanTaoLiu/MultiAxisPrinting/releases/download/interface-windows-course-2026-11-30/VERIFICATION.json) · [macOS verification](https://github.com/RyanTaoLiu/MultiAxisPrinting/releases/download/interface-preview-2026-11-27-r2/VERIFICATION.json)
-or [Linux verification record](https://github.com/RyanTaoLiu/MultiAxisPrinting/releases/download/interface-linux-preview-2026-11-27/VERIFICATION.json) for the downloaded version.
+See the matching [Windows verification](https://github.com/RyanTaoLiu/MultiAxisPrinting/releases/download/interface-course-2026-12-01/VERIFICATION.json) · [macOS verification](https://github.com/RyanTaoLiu/MultiAxisPrinting/releases/download/interface-course-2026-12-01/VERIFICATION.json)
+or [Linux verification record](https://github.com/RyanTaoLiu/MultiAxisPrinting/releases/download/interface-course-2026-12-01/VERIFICATION.json) for the downloaded version.
 
 ### Downloads, installed files and later launches
 

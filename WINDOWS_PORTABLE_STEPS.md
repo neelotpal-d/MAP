@@ -1,6 +1,6 @@
 # Manual setup: download Python automatically
 
-Use the [EXE installer](https://github.com/RyanTaoLiu/MultiAxisPrinting/releases/download/interface-windows-course-2026-11-30/MultiAxisPrinting-Setup-Windows.exe) for the simplest setup.
+Use the [EXE installer](https://github.com/RyanTaoLiu/MultiAxisPrinting/releases/download/interface-course-2026-12-01/MultiAxisPrinting-Setup-Windows.exe) for the simplest setup.
 Already have Anaconda or Miniforge? Use the [existing-Conda steps](https://github.com/RyanTaoLiu/MultiAxisPrinting/blob/dev2/WINDOWS_INSTALL.md#manual-setup)
 and skip this Python-download route.
 
