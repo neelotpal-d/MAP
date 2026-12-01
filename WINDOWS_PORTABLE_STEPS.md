@@ -144,9 +144,12 @@ if ($LASTEXITCODE -ne 0) { throw "Application setup or verification failed. Keep
 </details>
 
 
-Choose **Help > Course Instructions**. On later visits, set the same folder
-variables, change to `$appFolder` and run the launch command. Skip downloads
-and setup after a successful installation. Keep the folders at their original paths.
+Choose **Help > Course Instructions**. On later visits, open the same application
+folder in File Explorer and double-click **launch_windows.cmd**. This uses the
+application runtime created by setup and does not depend on variables from an
+earlier PowerShell window. Skip downloads and setup after a successful installation.
+Keep the folders at their original paths. This shortcut route assumes the default
+runtime created by these steps; for an earlier custom prefix, use its original launcher.
 
 If a command fails, stop and keep the error output and existing files.
 

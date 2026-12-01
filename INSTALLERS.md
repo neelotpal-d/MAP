@@ -2,6 +2,8 @@
 
 Choose the installer for your operating system:
 
+Downloads from the interface repository require a GitHub account with access.
+
 For Windows: [EXE setup (recommended)](https://github.com/RyanTaoLiu/MultiAxisPrinting/blob/dev2/WINDOWS_INSTALL.md#exe-installer-recommended) or [manual setup](https://github.com/RyanTaoLiu/MultiAxisPrinting/blob/dev2/WINDOWS_INSTALL.md#manual-setup).
 
 | Platform | Download |
