@@ -73,9 +73,12 @@ Choose one method. **Already have the application files? Skip downloading and us
 
 | Method | Do this |
 |---|---|
-| Application ZIP | Download [Windows application.zip](https://github.com/RyanTaoLiu/MultiAxisPrinting/releases/download/interface-windows-course-2026-11-30/application.zip) or [macOS/Linux application.zip](https://github.com/RyanTaoLiu/MultiAxisPrinting/releases/download/interface-linux-preview-2026-11-27/application.zip), then extract it. |
-| GitHub source ZIP | In the [interface repository's dev2 branch](https://github.com/RyanTaoLiu/MultiAxisPrinting/tree/dev2), choose **Code > Download ZIP**, or [download the dev2 ZIP](https://github.com/RyanTaoLiu/MultiAxisPrinting/archive/refs/heads/dev2.zip). Extract it. |
+| Source ZIP — all platforms | [Download the dev2 source ZIP](https://github.com/RyanTaoLiu/MultiAxisPrinting/archive/refs/heads/dev2.zip), or select **dev2 > Code > Download ZIP** in the interface repository. Extract it. |
 | Git clone | Run the command below in the folder where you keep source code. |
+
+The same source ZIP or clone is used on Windows, macOS and Linux. Setup selects
+the matching environment and accelerators. Already have a complete folder from
+a release file named `application.zip`? Use it and skip downloading again.
 
 ```text
 git clone --depth 1 --single-branch --branch dev2 https://github.com/RyanTaoLiu/MultiAxisPrinting.git

@@ -10,17 +10,16 @@ automatically; no checksum knowledge is needed.
 
 **1. Get the application files. Already have them? Skip this step.**
 
-Use [application.zip](https://github.com/RyanTaoLiu/MultiAxisPrinting/releases/download/interface-windows-course-2026-11-30/application.zip), the [GitHub dev2 source ZIP](https://github.com/RyanTaoLiu/MultiAxisPrinting/archive/refs/heads/dev2.zip),
-or an existing `dev2` clone. Extract a ZIP and locate the folder containing
-`setup.py` and `launch.py`. See [all three download methods](https://github.com/RyanTaoLiu/MultiAxisPrinting/blob/dev2/WINDOWS_INSTALL.md#manual-setup).
-GitHub may ask you to sign in.
+Use the [shared dev2 source ZIP](https://github.com/RyanTaoLiu/MultiAxisPrinting/archive/refs/heads/dev2.zip) or an existing `dev2` clone.
+Extract a ZIP and locate the folder containing `setup.py` and `launch.py`.
+This source is shared by Windows, macOS and Linux. See [download choices](https://github.com/RyanTaoLiu/MultiAxisPrinting/blob/dev2/WINDOWS_INSTALL.md#manual-setup).
+GitHub may ask you to sign in. After extracting a source ZIP or cloning, skip the optional release-package extraction below.
+An already-extracted release `application.zip` folder also works; no second download is needed.
 
 **2. Open PowerShell and choose your folders.**
 
-If you already extracted a source ZIP or cloned the repository, change
-`$appFolder` below to that existing application folder. Otherwise leave the
-example path. If your downloaded application ZIP has a different filename,
-change `$sourceZip` too. Keep the same PowerShell window open.
+Change `$appFolder` below to the application folder you extracted or cloned.
+Use the folder containing `setup.py` and `launch.py`. Keep the same PowerShell window open.
 
 <details>
 <summary>Copy the folder commands</summary>
@@ -30,7 +29,6 @@ $ErrorActionPreference = "Stop"
 $baseFolder = Join-Path $env:USERPROFILE "MultiAxisPrinting-PortableTest"
 $appFolder = Join-Path $baseFolder "app"
 $toolsFolder = Join-Path $baseFolder "tools"
-$sourceZip = Join-Path $env:USERPROFILE "Downloads\application.zip"
 New-Item -ItemType Directory -Path $toolsFolder -Force | Out-Null
 $env:MAMBA_ROOT_PREFIX = Join-Path $toolsFolder "mamba-root"
 ```
@@ -38,29 +36,7 @@ $env:MAMBA_ROOT_PREFIX = Join-Path $toolsFolder "mamba-root"
 </details>
 
 
-**3. Extract application.zip only if it has not been extracted yet.**
-
-Already extracted it, used GitHub's source ZIP, or cloned? **Skip this step.**
-The commands here are specifically for the named release's `application.zip`.
-
-<details>
-<summary>Copy the release ZIP extraction commands</summary>
-
-```powershell
-if (Test-Path -LiteralPath $appFolder) {
-    throw "Application folder exists. If its extraction completed, skip this step; otherwise keep it and choose a new appFolder."
-}
-$expectedAppHash = "c2bc30510a0f5ee7a2e472126f212909e940f857e9a6741c75cd60147228e6f9"
-if ((Get-FileHash -LiteralPath $sourceZip -Algorithm SHA256).Hash -ne $expectedAppHash) {
-    throw "Application ZIP checksum does not match this release. Stop here."
-}
-Expand-Archive -LiteralPath $sourceZip -DestinationPath $appFolder
-```
-
-</details>
-
-
-**4. Download Python. Already completed these steps? The commands reuse and check it.**
+**3. Download Python. Already completed these steps? The commands reuse and check it.**
 
 Run both command boxes in order. They download a small portable environment
 manager and let it create Python. No Git, Python or Conda installation is required.
@@ -109,7 +85,7 @@ if ($LASTEXITCODE -ne 0) { throw "Bootstrap Python verification failed. Stop her
 </details>
 
 
-**5. Set up the application. If its environment exists, check it instead of reinstalling.**
+**4. Set up the application. If its environment exists, check it instead of reinstalling.**
 
 Setup installs and checks the native accelerators automatically.
 
@@ -132,7 +108,7 @@ if ($LASTEXITCODE -ne 0) { throw "Application setup or verification failed. Keep
 </details>
 
 
-**6. Launch. If this copy is already open, skip this step.**
+**5. Launch. If this copy is already open, skip this step.**
 
 <details>
 <summary>Copy the launch command</summary>
@@ -152,6 +128,39 @@ Keep the folders at their original paths. This shortcut route assumes the defaul
 runtime created by these steps; for an earlier custom prefix, use its original launcher.
 
 If a command fails, stop and keep the error output and existing files.
+
+<details>
+<summary>Already have an unextracted release application.zip?</summary>
+
+Run this only between the folder commands and Python setup if using that
+named release package instead of the shared source ZIP. Set a new `$appFolder`
+destination and use your actual ZIP filename.
+
+**Optional: extracting an existing 30-November release application.zip**
+
+Using the shared source ZIP or a clone? **Skip this step.**
+These commands are only for an unextracted `application.zip` from the 30-November
+release. That filename means a saved application-folder snapshot; it does not
+contain an installed Python environment. It is optional for manual setup.
+
+<details>
+<summary>Copy the release ZIP extraction commands</summary>
+
+```powershell
+$sourceZip = Join-Path $env:USERPROFILE "Downloads\application.zip"
+if (Test-Path -LiteralPath $appFolder) {
+    throw "Application folder exists. If its extraction completed, skip this step; otherwise keep it and choose a new appFolder."
+}
+$expectedAppHash = "c2bc30510a0f5ee7a2e472126f212909e940f857e9a6741c75cd60147228e6f9"
+if ((Get-FileHash -LiteralPath $sourceZip -Algorithm SHA256).Hash -ne $expectedAppHash) {
+    throw "Application ZIP checksum does not match this release. Stop here."
+}
+Expand-Archive -LiteralPath $sourceZip -DestinationPath $appFolder
+```
+
+</details>
+
+</details>
 
 <details>
 <summary>Download checks, troubleshooting and technical details</summary>
