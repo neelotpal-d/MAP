@@ -1,9 +1,5 @@
 # MAP — multi-axis process-planning tools
 
-## Current course notes: all platforms
-
-**Course notes are shared across Windows, macOS and Linux.** The current notes, screenshots and exercise links are maintained in the [course source](https://github.com/RyanTaoLiu/MultiAxisPrinting/tree/dev2/course_reporting). For notes-only changes, [refresh the course reading copy](https://github.com/RyanTaoLiu/MultiAxisPrinting/blob/dev2/COURSE_NOTES.md) without reinstalling the application. Installer downloads retain the application and offline guide snapshot recorded for their release.
-
 ## Install and launch
 
 ### Recommended: use the interface installation packages
@@ -159,3 +155,7 @@ python -m external_projected_pipeline doctor
 See AUTHORS.md for authorship details. Original SIREN, Bambu-derived
 and other third-party authorship/licences remain applicable; see
 THIRD_PARTY_NOTICES.md and LICENSE_STATUS.md. Generated results, checkpoints and runtime environments are stored separately from source.
+
+## Current course notes: all platforms
+
+**Course notes are shared across Windows, macOS and Linux.** The current notes, screenshots and exercise links are maintained in the [course source](https://github.com/RyanTaoLiu/MultiAxisPrinting/tree/dev2/course_reporting). For notes-only changes, [refresh the course reading copy](https://github.com/RyanTaoLiu/MultiAxisPrinting/blob/dev2/COURSE_NOTES.md) without reinstalling the application. Installer downloads retain the application and offline guide snapshot recorded for their release.
